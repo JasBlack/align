@@ -242,7 +242,8 @@ Gotchas:
   Open against the kit: mediabunny still loads from jsDelivr at runtime (kit says vendor
   essentials); red is used for failed matches and error toasts (kit: rec/danger only).
   SnipSnap pieces kept: round play key, inset timeline, uppercase progress overlay,
-  left-edged toasts. Purple = pins/markers, green = active state and screen handles.
+  toasts (an even 1 px border and a status LED before the text, never a coloured stripe down one side:
+  that stripe reads as AI-made, Dec 2026). Purple = pins/markers, green = active state and screen handles.
 
 - **NGF similarity** (squared dot of normalized gradients) is the core choice: it is
   blind to contrast inversion, false colour and emboss, and flat glitch noise carries
